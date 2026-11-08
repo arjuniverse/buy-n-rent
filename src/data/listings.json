@@ -1,0 +1,277 @@
+[
+  {
+    "id": "l-001",
+    "title": "3 BHK Apartment in Prestige Lakeside Habitat",
+    "category": "apartments", "categoryGroup": "property", "listingType": "buy",
+    "price": 14500000, "pricePeriod": null,
+    "area": "Whitefield", "city": "Bengaluru",
+    "description": "Spacious east-facing 3 BHK on the 12th floor with views of the central lake. Vitrified flooring, modular kitchen, three balconies and two covered parking slots. The society offers a clubhouse, swimming pool, tennis court and 24x7 security. Walking distance to the Whitefield metro and ITPL.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "bedrooms": 3, "bathrooms": 3, "area": 1850, "furnishing": "Semi-furnished", "floor": "12 of 24" },
+    "seller": { "name": "Ramesh Iyer", "type": "Owner", "rating": 4.8, "reviews": 21, "memberSince": "2021", "verified": true, "responseTime": "Usually replies within 2 hours" },
+    "status": "available", "createdAt": "2026-11-06T09:30:00+05:30", "featured": true, "popular": false
+  },
+  {
+    "id": "l-002",
+    "title": "Furnished 2 BHK near Indiranagar 100 Feet Road",
+    "category": "apartments", "categoryGroup": "property", "listingType": "rent",
+    "price": 42000, "pricePeriod": "month",
+    "area": "Indiranagar", "city": "Bengaluru",
+    "description": "Bright, fully furnished 2 BHK in a quiet lane, five minutes from the cafes and restaurants of 100 Feet Road. Includes wardrobes, a double bed in each room, sofa, TV unit, AC in both bedrooms and a modular kitchen. Preferred tenants: working professionals or small families. Two-month deposit.",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "bedrooms": 2, "bathrooms": 2, "area": 1150, "furnishing": "Fully furnished", "floor": "3 of 5" },
+    "seller": { "name": "Meera Nair", "type": "Owner", "rating": 4.9, "reviews": 34, "memberSince": "2020", "verified": true, "responseTime": "Usually replies within 1 hour" },
+    "status": "available", "createdAt": "2026-11-07T14:10:00+05:30", "featured": true, "popular": false
+  },
+  {
+    "id": "l-003",
+    "title": "4 BHK Luxury Villa with Private Garden, Sarjapur Road",
+    "category": "villas", "categoryGroup": "property", "listingType": "buy",
+    "price": 32000000, "pricePeriod": null,
+    "area": "Sarjapur Road", "city": "Bengaluru",
+    "description": "Contemporary 4 BHK villa in a gated community of 120 homes. Double-height living room, private landscaped garden, home-theatre room and a terrace with a barbecue corner. Solar water heating, rainwater harvesting and a dedicated 3-car garage. Ready to move in with a BBMP-approved khata.",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "bedrooms": 4, "bathrooms": 5, "area": 3600, "furnishing": "Semi-furnished", "amenities": "Gated community" },
+    "seller": { "name": "Skyline Realty", "type": "Agent", "rating": 4.6, "reviews": 88, "memberSince": "2018", "verified": true, "responseTime": "Usually replies within 3 hours" },
+    "status": "available", "createdAt": "2026-11-03T11:00:00+05:30", "featured": true, "popular": false
+  },
+  {
+    "id": "l-004",
+    "title": "Independent 3 BHK House in JP Nagar 7th Phase",
+    "category": "houses", "categoryGroup": "property", "listingType": "buy",
+    "price": 23500000, "pricePeriod": null,
+    "area": "JP Nagar", "city": "Bengaluru",
+    "description": "Well-maintained independent house on a 30x40 site with a rental-ready ground floor. Vastu-compliant layout, covered parking for two cars, borewell plus Cauvery water connection and a roof terrace. Close to schools, Jayadeva Hospital and the upcoming metro line.",
+    "images": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "bedrooms": 3, "bathrooms": 3, "area": 2200, "furnishing": "Unfurnished", "plotSize": "30x40 ft" },
+    "seller": { "name": "Suresh Kulkarni", "type": "Owner", "rating": 4.7, "reviews": 12, "memberSince": "2022", "verified": true, "responseTime": "Usually replies within a day" },
+    "status": "available", "createdAt": "2026-10-29T16:45:00+05:30", "featured": true, "popular": false
+  },
+  {
+    "id": "l-005",
+    "title": "4 BHK Villa with Pool in Koregaon Park",
+    "category": "villas", "categoryGroup": "property", "listingType": "rent",
+    "price": 95000, "pricePeriod": "month",
+    "area": "Koregaon Park", "city": "Pune",
+    "description": "Elegant fully furnished villa on a tree-lined street, with a private plunge pool, large lawn and a covered patio. Four en-suite bedrooms, servant quarters, power backup and a three-car parking area. Suited to families or corporate lease. Minimum 11-month agreement.",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "bedrooms": 4, "bathrooms": 4, "area": 3200, "furnishing": "Fully furnished", "amenities": "Standalone" },
+    "seller": { "name": "Anita Deshmukh", "type": "Owner", "rating": 4.9, "reviews": 17, "memberSince": "2021", "verified": true, "responseTime": "Usually replies within 2 hours" },
+    "status": "available", "createdAt": "2026-11-01T10:20:00+05:30", "featured": true, "popular": false
+  },
+  {
+    "id": "l-006",
+    "title": "Plug-and-play Office Space in Koramangala 5th Block",
+    "category": "commercial", "categoryGroup": "property", "listingType": "rent",
+    "price": 85000, "pricePeriod": "month",
+    "area": "Koramangala", "city": "Bengaluru",
+    "description": "Fully fitted 1,400 sq ft office on the second floor with 18 workstations, two cabins, a meeting room and a pantry. High-speed fibre, centralised AC, power backup and four car parking slots. Ideal for startups and small teams. Available immediately on a three-year lease.",
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "spaceType": "Office", "area": 1400, "parking": 4, "furnishing": "Fully furnished" },
+    "seller": { "name": "WorkNest Spaces", "type": "Agent", "rating": 4.5, "reviews": 56, "memberSince": "2019", "verified": true, "responseTime": "Usually replies within 4 hours" },
+    "status": "available", "createdAt": "2026-10-31T12:00:00+05:30", "featured": false, "popular": false
+  },
+  {
+    "id": "l-007",
+    "title": "Prime Retail Shop on MG Road, Ground Floor",
+    "category": "commercial", "categoryGroup": "property", "listingType": "buy",
+    "price": 18000000, "pricePeriod": null,
+    "area": "MG Road", "city": "Bengaluru",
+    "description": "Corner ground-floor shop with 22 ft frontage on one of the city's busiest high streets, a two-minute walk from MG Road metro. Existing tenant pays steady rent, so this works as an immediate income investment. Clear title and all documents available for verification.",
+    "images": [
+      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "spaceType": "Shop", "area": 650, "parking": 1, "furnishing": "Unfurnished" },
+    "seller": { "name": "Vikram Shetty", "type": "Owner", "rating": 4.4, "reviews": 9, "memberSince": "2023", "verified": false, "responseTime": "Usually replies within a day" },
+    "status": "available", "createdAt": "2026-10-25T09:00:00+05:30", "featured": false, "popular": false
+  },
+  {
+    "id": "l-008",
+    "title": "BDA-approved Residential Plot near Devanahalli",
+    "category": "plots", "categoryGroup": "property", "listingType": "buy",
+    "price": 6800000, "pricePeriod": null,
+    "area": "Devanahalli", "city": "Bengaluru",
+    "description": "East-facing 30x40 corner plot in a layout with tarred roads, underground drainage and street lights. Five minutes from the airport road and the upcoming business park. Ideal for building your dream home or as a long-term investment. Clear A-khata and bank loan available.",
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "area": 1200, "dimensions": "30x40 ft", "facing": "East", "approval": "BDA" },
+    "seller": { "name": "Greenfield Layouts", "type": "Agent", "rating": 4.3, "reviews": 41, "memberSince": "2019", "verified": true, "responseTime": "Usually replies within 5 hours" },
+    "status": "available", "createdAt": "2026-10-20T15:30:00+05:30", "featured": false, "popular": false
+  },
+  {
+    "id": "l-009",
+    "title": "Modern Studio Apartment in Gachibowli",
+    "category": "apartments", "categoryGroup": "property", "listingType": "rent",
+    "price": 26000, "pricePeriod": "month",
+    "area": "Gachibowli", "city": "Hyderabad",
+    "description": "Compact, fully furnished studio in a gated tower five minutes from the Financial District. Includes queen bed, work desk, wardrobe, split AC and a kitchenette with induction hob and fridge. Building has a gym, rooftop lounge and reserved parking.",
+    "images": [
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "bedrooms": 1, "bathrooms": 1, "area": 520, "furnishing": "Fully furnished", "floor": "9 of 18" },
+    "seller": { "name": "Harini Reddy", "type": "Owner", "rating": 4.8, "reviews": 15, "memberSince": "2022", "verified": true, "responseTime": "Usually replies within 2 hours" },
+    "status": "booked", "createdAt": "2026-10-27T18:00:00+05:30", "featured": false, "popular": false
+  },
+  {
+    "id": "l-010",
+    "title": "MacBook Pro 14-inch M3 Pro, 18GB / 512GB",
+    "category": "electronics", "categoryGroup": "item", "listingType": "buy",
+    "price": 132000, "pricePeriod": null,
+    "area": "HSR Layout", "city": "Bengaluru",
+    "description": "Space Black MacBook Pro bought in early 2024 and used for light development work. Battery health 94%, 112 charge cycles, no dents or scratches. Comes with the original box, MagSafe charger and a protective sleeve. AppleCare+ valid until January 2027.",
+    "images": [
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "Apple", "model": "MacBook Pro 14 (M3 Pro)", "age": "2024", "condition": "Like new" },
+    "seller": { "name": "Arjun Rao", "type": "Individual", "rating": 4.9, "reviews": 7, "memberSince": "2023", "verified": true, "responseTime": "Usually replies within 1 hour" },
+    "status": "available", "createdAt": "2026-11-07T20:15:00+05:30", "featured": false, "popular": true
+  },
+  {
+    "id": "l-011",
+    "title": "Sony A7 III Mirrorless Camera Kit — Daily Rental",
+    "category": "electronics", "categoryGroup": "item", "listingType": "rent",
+    "price": 1800, "pricePeriod": "day",
+    "area": "Indiranagar", "city": "Bengaluru",
+    "description": "Full-frame Sony A7 III with a 24-70mm f/2.8 lens, two batteries, a 128GB SD card and a padded bag. Perfect for weddings, shoots and travel. Refundable deposit of ₹15,000 and a valid ID are required. Pickup from Indiranagar; free pickup on weekdays.",
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "Sony", "model": "A7 III + 24-70mm f/2.8", "age": "2023", "condition": "Good" },
+    "seller": { "name": "Frame & Focus Rentals", "type": "Dealer", "rating": 4.7, "reviews": 112, "memberSince": "2019", "verified": true, "responseTime": "Usually replies within 30 minutes" },
+    "status": "available", "createdAt": "2026-11-05T13:40:00+05:30", "featured": false, "popular": true
+  },
+  {
+    "id": "l-012",
+    "title": "L-shaped Fabric Sofa, 6 Seater",
+    "category": "furniture", "categoryGroup": "item", "listingType": "buy",
+    "price": 38000, "pricePeriod": null,
+    "area": "Jayanagar", "city": "Bengaluru",
+    "description": "Comfortable grey L-shaped sofa with a reversible chaise, high-density foam and removable washable covers. Bought a year ago from a premium furniture store for ₹72,000. Moving cities, so selling at a fair price. Pickup only; help with loading available.",
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "material": "Fabric, solid wood frame", "dimensions": "270 x 160 cm", "age": "1 year", "condition": "Good" },
+    "seller": { "name": "Divya Menon", "type": "Individual", "rating": 4.6, "reviews": 5, "memberSince": "2024", "verified": true, "responseTime": "Usually replies within 3 hours" },
+    "status": "available", "createdAt": "2026-11-04T17:25:00+05:30", "featured": false, "popular": true
+  },
+  {
+    "id": "l-013",
+    "title": "Teak Wood 6-Seater Dining Set — Monthly Rental",
+    "category": "furniture", "categoryGroup": "item", "listingType": "rent",
+    "price": 3500, "pricePeriod": "month",
+    "area": "Madhapur", "city": "Hyderabad",
+    "description": "Solid teak dining table with six cushioned chairs, in excellent condition. Ideal for rented homes or short postings. Free delivery and setup within Hyderabad, with a one-month security deposit. Minimum rental of three months.",
+    "images": [
+      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "material": "Solid teak", "dimensions": "180 x 90 cm", "age": "2 years", "condition": "Good" },
+    "seller": { "name": "RentEase Furniture", "type": "Dealer", "rating": 4.5, "reviews": 203, "memberSince": "2018", "verified": true, "responseTime": "Usually replies within 1 hour" },
+    "status": "available", "createdAt": "2026-10-30T11:15:00+05:30", "featured": false, "popular": false
+  },
+  {
+    "id": "l-014",
+    "title": "Royal Enfield Classic 350 (2022), Single Owner",
+    "category": "vehicles", "categoryGroup": "item", "listingType": "buy",
+    "price": 145000, "pricePeriod": null,
+    "area": "Malleshwaram", "city": "Bengaluru",
+    "description": "Halcyon Black Classic 350 with 14,200 km on the odometer. Regularly serviced at an authorised centre with all records available. New tyres, a touring windshield and crash guards fitted. Insurance valid until August 2027 and a clean transfer is assured.",
+    "images": [
+      "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "Royal Enfield Classic 350", "year": 2022, "kmDriven": 14200, "fuel": "Petrol", "transmission": "Manual" },
+    "seller": { "name": "Karthik S", "type": "Individual", "rating": 4.7, "reviews": 11, "memberSince": "2022", "verified": true, "responseTime": "Usually replies within 2 hours" },
+    "status": "available", "createdAt": "2026-11-02T08:50:00+05:30", "featured": false, "popular": true
+  },
+  {
+    "id": "l-015",
+    "title": "Honda City (Automatic) Self-drive Rental",
+    "category": "vehicles", "categoryGroup": "item", "listingType": "rent",
+    "price": 2500, "pricePeriod": "day",
+    "area": "Koramangala", "city": "Bengaluru",
+    "description": "Clean 2023 Honda City ZX automatic with sunroof, reverse camera and Apple CarPlay. 250 km per day included, with extra kilometres at ₹9 each. Fuel is not included. Valid driving licence and a refundable deposit of ₹10,000 required. Airport delivery available.",
+    "images": [
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "Honda City ZX", "year": 2023, "kmDriven": 21000, "fuel": "Petrol", "transmission": "Automatic" },
+    "seller": { "name": "DriveEasy Bengaluru", "type": "Dealer", "rating": 4.6, "reviews": 340, "memberSince": "2020", "verified": true, "responseTime": "Usually replies within 20 minutes" },
+    "status": "available", "createdAt": "2026-11-06T19:05:00+05:30", "featured": false, "popular": true
+  },
+  {
+    "id": "l-016",
+    "title": "LG 7 kg Front Load Washing Machine, 2 Years Old",
+    "category": "appliances", "categoryGroup": "item", "listingType": "buy",
+    "price": 18500, "pricePeriod": null,
+    "area": "Marathahalli", "city": "Bengaluru",
+    "description": "Inverter direct-drive front loader with steam wash and six motions. Works perfectly, serviced in September with a new inlet valve. Seven months of warranty remain. Selling because we are moving abroad. Available for demo before purchase.",
+    "images": [
+      "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "LG", "capacity": "7 kg", "warranty": "7 months", "condition": "Good" },
+    "seller": { "name": "Nikhil Joshi", "type": "Individual", "rating": 4.5, "reviews": 3, "memberSince": "2025", "verified": false, "responseTime": "Usually replies within 4 hours" },
+    "status": "sold", "createdAt": "2026-10-22T10:10:00+05:30", "featured": false, "popular": false
+  },
+  {
+    "id": "l-017",
+    "title": "Samsung 1.5 Ton Inverter Split AC — Monthly Rental",
+    "category": "appliances", "categoryGroup": "item", "listingType": "rent",
+    "price": 1800, "pricePeriod": "month",
+    "area": "BTM Layout", "city": "Bengaluru",
+    "description": "5-star Samsung inverter split AC with free installation and uninstallation, plus periodic servicing during the rental. Great for PG rooms and rented flats. One month deposit, minimum rental of six months.",
+    "images": [
+      "https://images.unsplash.com/photo-1631545804804-96d1d1d5d61c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "Samsung", "capacity": "1.5 ton", "warranty": "Covered by rental", "condition": "Like new" },
+    "seller": { "name": "CoolRent Appliances", "type": "Dealer", "rating": 4.4, "reviews": 156, "memberSince": "2019", "verified": true, "responseTime": "Usually replies within 1 hour" },
+    "status": "available", "createdAt": "2026-10-28T12:30:00+05:30", "featured": false, "popular": true
+  },
+  {
+    "id": "l-018",
+    "title": "Trek Marlin 7 Mountain Bike, Medium Frame",
+    "category": "other", "categoryGroup": "item", "listingType": "buy",
+    "price": 42000, "pricePeriod": null,
+    "area": "Koramangala", "city": "Bengaluru",
+    "description": "Trek Marlin 7 with a 29-inch wheelset, hydraulic disc brakes and a 1x10 drivetrain, ridden gently on weekends for about a year. Recently tuned with fresh brake pads. Includes a helmet, bottle cage and a pump. Fits riders 5'6\" to 5'11\".",
+    "images": [
+      "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "specs": { "brand": "Trek", "age": "1 year", "condition": "Like new" },
+    "seller": { "name": "Rohit Banerjee", "type": "Individual", "rating": 4.8, "reviews": 6, "memberSince": "2024", "verified": true, "responseTime": "Usually replies within 2 hours" },
+    "status": "available", "createdAt": "2026-11-08T07:45:00+05:30", "featured": false, "popular": true
+  }
+]

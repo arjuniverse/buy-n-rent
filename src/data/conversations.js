@@ -1,0 +1,58 @@
+export const conversations = [
+  {
+    id: 'c1',
+    name: 'Meera Nair',
+    listingId: 'l-002',
+    listingTitle: 'Furnished 2 BHK near Indiranagar',
+    online: true,
+    unread: 2,
+    messages: [
+      { id: 1, from: 'them', text: 'Hi! Thanks for your interest in the 2 BHK. Are you looking to move in this month?', time: '10:02 AM' },
+      { id: 2, from: 'me', text: 'Yes, around the 1st of December. Is the flat still available?', time: '10:05 AM' },
+      { id: 3, from: 'them', text: 'It is. The current tenant leaves on the 28th, so you can move in from the 1st.', time: '10:09 AM' },
+      { id: 4, from: 'me', text: 'Great. Can I visit this Saturday afternoon?', time: '10:12 AM' },
+      { id: 5, from: 'them', text: 'Saturday works. Would 4 PM suit you? I can share the exact location.', time: '10:20 AM' },
+      { id: 6, from: 'them', text: 'Please bring an ID for the society gate entry.', time: '10:21 AM' },
+    ],
+  },
+  {
+    id: 'c2',
+    name: 'Arjun Rao',
+    listingId: 'l-010',
+    listingTitle: 'MacBook Pro 14-inch M3 Pro',
+    online: false,
+    unread: 0,
+    messages: [
+      { id: 1, from: 'me', text: 'Hi Arjun, is the MacBook still available? Would you take ₹1,25,000?', time: 'Yesterday' },
+      { id: 2, from: 'them', text: 'Hello! Yes it is. I can do ₹1,28,000 as the final price, with the box and charger included.', time: 'Yesterday' },
+      { id: 3, from: 'me', text: 'Deal. Can we meet at a mall so I can check it first?', time: 'Yesterday' },
+      { id: 4, from: 'them', text: 'Sure. Phoenix Marketcity on Sunday evening works for me.', time: 'Yesterday' },
+    ],
+  },
+  {
+    id: 'c3',
+    name: 'DriveEasy Bengaluru',
+    listingId: 'l-015',
+    listingTitle: 'Honda City (Automatic) Self-drive',
+    online: true,
+    unread: 0,
+    messages: [
+      { id: 1, from: 'me', text: 'I need the car for the weekend of 14-16 Nov. Is it free?', time: 'Mon' },
+      { id: 2, from: 'them', text: 'Yes, those dates are open. That is 3 days at ₹2,500, so ₹7,500 plus a ₹10,000 refundable deposit.', time: 'Mon' },
+      { id: 3, from: 'me', text: 'Can you deliver to Kempegowda Airport on Friday morning?', time: 'Mon' },
+      { id: 4, from: 'them', text: 'Airport delivery is available for ₹300. We will need your driving licence copy.', time: 'Mon' },
+    ],
+  },
+  {
+    id: 'c4',
+    name: 'Divya Menon',
+    listingId: 'l-012',
+    listingTitle: 'L-shaped Fabric Sofa, 6 Seater',
+    online: false,
+    unread: 1,
+    messages: [
+      { id: 1, from: 'me', text: 'Hi, does the sofa fit through a standard door? Planning to bring a tempo.', time: 'Sat' },
+      { id: 2, from: 'them', text: 'Yes, the chaise detaches and it came up in our lift without trouble.', time: 'Sat' },
+    ],
+  },
+];
